@@ -1,0 +1,5 @@
+Cleaning build artifacts...
+rm -rf build lib bin
+rm -f *.o *.so server client
+rm -rf tests/test_logs_* 
+✓ Clean complete

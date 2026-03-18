@@ -1,0 +1,92 @@
+[2025-11-09 00:25:27] [INFO] ========================================
+[2025-11-09 00:25:27] [INFO] TCP Server - Phase 4
+[2025-11-09 00:25:27] [INFO] ========================================
+[2025-11-09 00:25:27] [INFO] Port: 8888
+[2025-11-09 00:25:27] [INFO] Log Level: 1
+[2025-11-09 00:25:27] [INFO] Features: System Info Queries
+[2025-11-09 00:25:27] [INFO] Debug Build: NO
+[2025-11-09 00:25:27] [INFO] ========================================
+[2025-11-09 00:25:27] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:27] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:27] [INFO] Signal handlers configured
+[2025-11-09 00:25:27] [INFO] Server listening on 0.0.0.0:8888
+[2025-11-09 00:25:27] [INFO] Ready to handle system info queries
+[2025-11-09 00:25:27] [INFO] Press Ctrl+C to stop
+[2025-11-09 00:25:30] [INFO] Connection #1 from 127.0.0.1:32858
+[2025-11-09 00:25:30] [INFO] Added worker PID=20500 (total: 1, active: 1)
+[2025-11-09 00:25:30] [INFO] Child process 20500 handling client 127.0.0.1:32858
+[2025-11-09 00:25:31] [INFO] Connection #2 from 127.0.0.1:32874
+[2025-11-09 00:25:31] [INFO] Added worker PID=20503 (total: 2, active: 2)
+[2025-11-09 00:25:31] [INFO] Child process 20503 handling client 127.0.0.1:32874
+[2025-11-09 00:25:31] [INFO] Connection #3 from 127.0.0.1:32878
+[2025-11-09 00:25:31] [INFO] Added worker PID=20506 (total: 3, active: 3)
+[2025-11-09 00:25:31] [INFO] Child process 20506 handling client 127.0.0.1:32878
+[2025-11-09 00:25:31] [INFO] Connection #4 from 127.0.0.1:32884
+[2025-11-09 00:25:31] [INFO] Added worker PID=20509 (total: 4, active: 4)
+[2025-11-09 00:25:31] [INFO] Child process 20509 handling client 127.0.0.1:32884
+[2025-11-09 00:25:32] [INFO] Connection #5 from 127.0.0.1:32886
+[2025-11-09 00:25:32] [INFO] Added worker PID=20512 (total: 5, active: 5)
+[2025-11-09 00:25:32] [INFO] Child process 20512 handling client 127.0.0.1:32886
+[2025-11-09 00:25:32] [INFO] Connection #6 from 127.0.0.1:32902
+[2025-11-09 00:25:32] [INFO] Added worker PID=20515 (total: 6, active: 6)
+[2025-11-09 00:25:32] [INFO] Child process 20515 handling client 127.0.0.1:32902
+[2025-11-09 00:25:32] [INFO] Connection #7 from 127.0.0.1:32916
+[2025-11-09 00:25:32] [INFO] Added worker PID=20518 (total: 7, active: 7)
+[2025-11-09 00:25:32] [INFO] Child process 20518 handling client 127.0.0.1:32916
+[2025-11-09 00:25:33] [INFO] Connection #8 from 127.0.0.1:32924
+[2025-11-09 00:25:33] [INFO] Added worker PID=20521 (total: 8, active: 8)
+[2025-11-09 00:25:33] [INFO] Child process 20521 handling client 127.0.0.1:32924
+[2025-11-09 00:25:33] [INFO] Connection #9 from 127.0.0.1:32932
+[2025-11-09 00:25:33] [INFO] Added worker PID=20524 (total: 9, active: 9)
+[2025-11-09 00:25:33] [INFO] Child process 20524 handling client 127.0.0.1:32932
+[2025-11-09 00:25:33] [INFO] Connection #10 from 127.0.0.1:32938
+[2025-11-09 00:25:33] [INFO] Added worker PID=20527 (total: 10, active: 10)
+[2025-11-09 00:25:33] [INFO] Child process 20527 handling client 127.0.0.1:32938
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Child process 20512 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20512 (duration: 6 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Child process 20503 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20503 (duration: 7 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Child process 20506 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20506 (duration: 7 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Child process 20518 exited with status 0
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20518 (duration: 6 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Child process 20500 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20500 (duration: 8 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Client handler finished
+[2025-11-09 00:25:38] [INFO] Child process 20509 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20509 (duration: 7 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Child process 20521 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20521 (duration: 5 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Connection closed by peer
+[2025-11-09 00:25:38] [INFO] Child process 20527 exited with status 0
+[2025-11-09 00:25:38] [INFO] Client disconnected
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20527 (duration: 5 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Child process 20515 exited with status 0
+[2025-11-09 00:25:38] [INFO] Removing worker PID=20515 (duration: 6 sec, requests: 0)
+[2025-11-09 00:25:38] [INFO] Client handler finished

@@ -1,0 +1,35 @@
+[2025-11-09 00:25:49] [INFO] ========================================
+[2025-11-09 00:25:49] [INFO] TCP Server - Phase 4
+[2025-11-09 00:25:49] [INFO] ========================================
+[2025-11-09 00:25:49] [INFO] Port: 8888
+[2025-11-09 00:25:49] [INFO] Log Level: 1
+[2025-11-09 00:25:49] [INFO] Features: System Info Queries
+[2025-11-09 00:25:49] [INFO] Debug Build: NO
+[2025-11-09 00:25:49] [INFO] ========================================
+[2025-11-09 00:25:49] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:49] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:49] [INFO] Signal handlers configured
+[2025-11-09 00:25:49] [INFO] Server listening on 0.0.0.0:8888
+[2025-11-09 00:25:49] [INFO] Ready to handle system info queries
+[2025-11-09 00:25:49] [INFO] Press Ctrl+C to stop
+[2025-11-09 00:25:52] [INFO] Received signal 15, shutting down...
+[2025-11-09 00:25:52] [INFO] Server shutting down...
+[2025-11-09 00:25:52] [INFO] Terminating all workers...
+[2025-11-09 00:25:52] [INFO] Current worker count: 0
+[2025-11-09 00:25:52] [INFO] Terminating all workers...
+[2025-11-09 00:25:52] [INFO] Sent SIGTERM to 0 workers
+[2025-11-09 00:25:52] [INFO] Sent SIGTERM to all workers
+[2025-11-09 00:25:52] [INFO] Waiting for all workers to exit...
+[2025-11-09 00:25:52] [INFO] All workers exited cleanly
+[2025-11-09 00:25:52] [INFO] All 0 workers have exited (active_count was: 0)
+
+╔════════════════════════════════════════╗
+║      Process Manager Statistics       ║
+╠════════════════════════════════════════╣
+║ Total Workers:   0                    ║
+║ Active Workers:  0                    ║
+║ Current Count:   0                    ║
+║ Max Workers:     50                   ║
+╚════════════════════════════════════════╝
+
+[2025-11-09 00:25:52] [INFO] Server stopped

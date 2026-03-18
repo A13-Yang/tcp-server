@@ -1,0 +1,29 @@
+[2025-11-09 00:25:41] [INFO] ========================================
+[2025-11-09 00:25:41] [INFO] TCP Server - Phase 4
+[2025-11-09 00:25:41] [INFO] ========================================
+[2025-11-09 00:25:41] [INFO] Port: 8888
+[2025-11-09 00:25:41] [INFO] Log Level: 1
+[2025-11-09 00:25:41] [INFO] Features: System Info Queries
+[2025-11-09 00:25:41] [INFO] Debug Build: NO
+[2025-11-09 00:25:41] [INFO] ========================================
+[2025-11-09 00:25:41] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:41] [INFO] Process Manager initialized (max workers: 50)
+[2025-11-09 00:25:41] [INFO] Signal handlers configured
+[2025-11-09 00:25:41] [INFO] Server listening on 0.0.0.0:8888
+[2025-11-09 00:25:41] [INFO] Ready to handle system info queries
+[2025-11-09 00:25:41] [INFO] Press Ctrl+C to stop
+[2025-11-09 00:25:44] [INFO] Connection #1 from 127.0.0.1:59054
+[2025-11-09 00:25:44] [INFO] Added worker PID=21432 (total: 1, active: 1)
+[2025-11-09 00:25:44] [INFO] Child process 21432 handling client 127.0.0.1:59054
+[2025-11-09 00:25:44] [INFO] Processing request from client
+[2025-11-09 00:25:44] [INFO] Handling REQ_SYSTEM_INFO
+[2025-11-09 00:25:44] [INFO] Processing request from client
+[2025-11-09 00:25:44] [INFO] Handling REQ_CPU_USAGE
+[2025-11-09 00:25:44] [INFO] Processing request from client
+[2025-11-09 00:25:44] [INFO] Handling REQ_MEMORY_INFO
+[2025-11-09 00:25:45] [INFO] Processing request from client
+[2025-11-09 00:25:45] [INFO] Handling REQ_DISK_INFO
+[2025-11-09 00:25:45] [INFO] Client disconnected
+[2025-11-09 00:25:45] [INFO] Client handler finished
+[2025-11-09 00:25:45] [INFO] Child process 21432 exited with status 0
+[2025-11-09 00:25:45] [INFO] Removing worker PID=21432 (duration: 1 sec, requests: 0)

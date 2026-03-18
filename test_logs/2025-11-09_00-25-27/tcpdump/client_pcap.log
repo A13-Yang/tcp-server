@@ -1,0 +1,136 @@
+[2025-11-09 00:25:44] [INFO] Connection Manager initialized (max: 50)
+[2025-11-09 00:25:44] [INFO] ========================================
+[2025-11-09 00:25:44] [INFO] TCP Client - Phase 3
+[2025-11-09 00:25:44] [INFO] ========================================
+[2025-11-09 00:25:44] [INFO] Server: localhost:8888
+[2025-11-09 00:25:44] [INFO] Features: System Info Queries
+[2025-11-09 00:25:44] [INFO] ========================================
+[2025-11-09 00:25:44] [INFO] Connecting to server...
+
+╔════════════════════════════════════════╗
+║   Connected to Server Successfully!   ║
+╚════════════════════════════════════════╝
+[2025-11-09 00:25:44] [INFO] Connected successfully!
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:44] [INFO] Requesting system information...
+
+╔════════════════════════════════════════╗
+║         System Information             ║
+╠════════════════════════════════════════╣
+║ OS:          Linux                     ║
+║ Hostname:    MSI                       ║
+║ Kernel:      6.6.87.2-microsoft-standard-WSL2 ║
+║ Architecture: x86_64                   ║
+║ Uptime:      0 days 01:28:19        ║
+║ Processes:   197                       ║
+╚════════════════════════════════════════╝
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:44] [INFO] Requesting CPU usage...
+
+╔════════════════════════════════════════╗
+║          CPU Usage Statistics          ║
+╠════════════════════════════════════════╣
+║ User:        289986     (6.8  %)        ║
+║ Nice:        0          (0.0  %)        ║
+║ System:      71611      (1.7  %)        ║
+║ Idle:        3866171    (91.2 %)        ║
+║ IOWait:      8638       (0.2  %)        ║
+╠════════════════════════════════════════╣
+║ Total Usage: 8.5%                     ║
+╚════════════════════════════════════════╝
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:44] [INFO] Requesting memory information...
+
+╔════════════════════════════════════════╗
+║        Memory Information (MB)         ║
+╠════════════════════════════════════════╣
+║ Total:       7864       MB              ║
+║ Used:        459        MB              ║
+║ Free:        7405       MB              ║
+║ Shared:      3          MB              ║
+║ Buffers:     7          MB              ║
+╠════════════════════════════════════════╣
+║ Usage:       5.8%                     ║
+╚════════════════════════════════════════╝
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:45] [INFO] Requesting disk information...
+
+╔════════════════════════════════════════╗
+║       Disk Information (/) GB          ║
+╠════════════════════════════════════════╣
+║ Total:       1006       GB              ║
+║ Used:        2          GB              ║
+║ Free:        1004       GB              ║
+║ Available:   953        GB              ║
+╠════════════════════════════════════════╣
+║ Usage:       0.2%                     ║
+╚════════════════════════════════════════╝
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:45] [INFO] Disconnecting...
+[2025-11-09 00:25:45] [INFO] Connection closed by peer
+
+╔════════════════════════════════════════╗
+║         Disconnected from Server      ║
+╚════════════════════════════════════════╝
+
+[2025-11-09 00:25:45] [INFO] Client stopped

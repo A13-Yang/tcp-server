@@ -1,0 +1,59 @@
+[CC] src/common/common.c -> build/common_common.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -fPIC -c src/common/common.c -o build/common_common.o
+[CC] src/common/logger.c -> build/common_logger.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -fPIC -c src/common/logger.c -o build/common_logger.o
+src/common/logger.c: In function ‘logger_init’:
+src/common/logger.c:57:37: warning: implicit declaration of function ‘fileno’ [-Wimplicit-function-declaration]
+   57 |         g_logger.use_color = isatty(fileno(stdout));
+      |                                     ^~~~~~
+[CC] src/common/protocol.c -> build/common_protocol.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -fPIC -c src/common/protocol.c -o build/common_protocol.o
+[CC] src/common/sysinfo.c -> build/common_sysinfo.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -fPIC -c src/common/sysinfo.c -o build/common_sysinfo.o
+[LINK] Creating shared library: lib/libutils.so
+gcc -shared -o lib/libutils.so build/common_common.o build/common_logger.o build/common_protocol.o build/common_sysinfo.o
+✓ Shared library created: lib/libutils.so
+[CC] src/server/process_manager.c -> build/server_process_manager.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -c src/server/process_manager.c -o build/server_process_manager.o
+src/server/process_manager.c: In function ‘pm_kill_all’:
+src/server/process_manager.c:234:13: warning: implicit declaration of function ‘kill’ [-Wimplicit-function-declaration]
+  234 |             kill(pm->workers[i].pid, SIGTERM);
+      |             ^~~~
+src/server/process_manager.c: In function ‘pm_wait_all’:
+src/server/process_manager.c:295:13: warning: implicit declaration of function ‘usleep’; did you mean ‘sleep’? [-Wimplicit-function-declaration]
+  295 |             usleep(100000); /* Sleep 100ms */
+      |             ^~~~~~
+      |             sleep
+[CC] src/server/server_main.c -> build/server_server_main.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -c src/server/server_main.c -o build/server_server_main.o
+src/server/server_main.c: In function ‘main’:
+src/server/server_main.c:380:17: warning: implicit declaration of function ‘kill’ [-Wimplicit-function-declaration]
+  380 |                 kill(g_pm.workers[i].pid, SIGKILL);
+      |                 ^~~~
+[LINK] Creating server: bin/server
+gcc -Wall -Wextra -std=c11 -I./include -O2 -o bin/server  build/server_process_manager.o  build/server_server_main.o -L./lib -Wl,-rpath,./lib -lutils
+✓ Server built: bin/server
+[CC] src/client/client_main.c -> build/client_client_main.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -c src/client/client_main.c -o build/client_client_main.o
+[CC] src/client/connection_manager.c -> build/client_connection_manager.o
+gcc -Wall -Wextra -std=c11 -I./include -O2 -c src/client/connection_manager.c -o build/client_connection_manager.o
+src/client/connection_manager.c: In function ‘cm_kill_all’:
+src/client/connection_manager.c:225:13: warning: implicit declaration of function ‘kill’ [-Wimplicit-function-declaration]
+  225 |             kill(cm->connections[i].pid, SIGTERM);
+      |             ^~~~
+[LINK] Creating client: bin/client
+gcc -Wall -Wextra -std=c11 -I./include -O2 -o bin/client  build/client_client_main.o  build/client_connection_manager.o -L./lib -Wl,-rpath,./lib -lutils
+✓ Client built: bin/client
+
+==========================================
+✓ Build complete!
+==========================================
+Executables:
+  Server: bin/server
+  Client: bin/client
+Shared library:
+  Utils:  lib/libutils.so
+
+Run server: bin/server -l 1
+Run client: bin/client -l 1 localhost 8888
+==========================================

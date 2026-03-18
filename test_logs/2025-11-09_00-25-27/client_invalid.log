@@ -1,0 +1,76 @@
+[2025-11-09 00:25:59] [INFO] Connection Manager initialized (max: 50)
+[2025-11-09 00:25:59] [INFO] ========================================
+[2025-11-09 00:25:59] [INFO] TCP Client - Phase 3
+[2025-11-09 00:25:59] [INFO] ========================================
+[2025-11-09 00:25:59] [INFO] Server: localhost:8888
+[2025-11-09 00:25:59] [INFO] Features: System Info Queries
+[2025-11-09 00:25:59] [INFO] ========================================
+[2025-11-09 00:25:59] [INFO] Connecting to server...
+
+╔════════════════════════════════════════╗
+║   Connected to Server Successfully!   ║
+╚════════════════════════════════════════╝
+[2025-11-09 00:25:59] [INFO] Connected successfully!
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [ERROR] Invalid choice
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [ERROR] Invalid input
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [ERROR] Invalid choice
+
+╔════════════════════════════════════════╗
+║    TCP Client - System Monitor        ║
+╠════════════════════════════════════════╣
+║  1. Query System Information           ║
+║  2. Query CPU Usage                    ║
+║  3. Query Memory Information           ║
+║  4. Query Disk Information             ║
+║  5. Send Echo Message                  ║
+║  6. Send Heartbeat                     ║
+║  0. Disconnect and Exit                ║
+╚════════════════════════════════════════╝
+
+Choice: [2025-11-09 00:25:59] [INFO] Disconnecting...
+[2025-11-09 00:25:59] [INFO] Connection closed by peer
+
+╔════════════════════════════════════════╗
+║         Disconnected from Server      ║
+╚════════════════════════════════════════╝
+
+[2025-11-09 00:25:59] [INFO] Client stopped
